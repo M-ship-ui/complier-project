@@ -1,0 +1,50 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Translator Web UI",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--web"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Translate & Run Fibonacci (Python + Stages)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["examples/fibonacci.tl", "--target", "python", "--run", "--stages"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Translate Calculator to C",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["examples/calculator.tl", "--target", "c", "--stages"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Interactive REPL",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--repl"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Run All Unit Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "unittest",
+            "args": ["discover", "-s", "tests", "-v"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
